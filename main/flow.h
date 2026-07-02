@@ -1,0 +1,1 @@
+// Deprecated Sensen protocol file - Replaced by device_protocol.h

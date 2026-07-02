@@ -1,0 +1,7 @@
+build/
+.cache/
+sdkconfig.old
+sdkconfig.defaults.old
+**/squareline/backup/**
+**/squareline/autosave/**
+components/lvgl/**

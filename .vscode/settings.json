@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "finger.h": "c",
+        "gui.h": "c",
+        "esp-bsp.h": "c",
+        "esp_wifi.h": "c",
+        "wifi_manager.h": "c",
+        "esp_wifi_remote.h": "c",
+        "log.h": "c",
+        "ui.h": "c",
+        "ethernet_manager.h": "c"
+    },
+    "idf.currentSetup": "D:/Espressif/frameworks/esp-idf-v5.4.1/"
+}
